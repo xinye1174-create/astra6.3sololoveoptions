@@ -2,6 +2,8 @@
 
 **V2 是当前的 30 秒单人舞蹈动画。** Blender 渲染三维角色，Core Graphics 绘制城堡和喷泉，FFmpeg 合成画面并保留参考片原声。成片为 720 × 1280 竖屏 MP4，30 fps，共 900 帧。
 
+[查看 Blender 成片](LemonSolo-V2.mp4) · [下载 MP4（约 12 MB）](https://github.com/xinye1174-create/astra6.3sololoveoptions/raw/refs/heads/main/LemonSolo-V2.mp4)
+
 ## 运行 V2
 
 仓库沿用开发时的目录名 [v3/](v3/)。这里存放的是第二版 Blender 动画。根目录的 `build.sh` 仍生成第一版。
@@ -12,7 +14,7 @@
 mkdir -p outputs
 ```
 
-将带 AAC 音轨的 30 秒参考片放在 `outputs/Reference-52-82.mp4`。本项目使用原录屏第 52 至 82 秒，音频需与动作从同一时刻开始。原录屏、音轨、个人照片和成片均未提交。脚本会覆盖同名输出文件。
+将带 AAC 音轨的 30 秒参考片放在 `outputs/Reference-52-82.mp4`。本项目使用原录屏第 52 至 82 秒，音频需与动作从同一时刻开始。公开的成片包含 30 秒参考片原声。原录屏、单独的音频文件和个人照片均未上传。脚本会覆盖同名输出文件。
 
 ```bash
 test -f outputs/Reference-52-82.mp4 && bash v3/build.sh
