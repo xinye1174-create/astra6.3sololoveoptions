@@ -2,3 +2,10 @@ frames/
 render
 *.mov
 *.mp4
+
+# Local render intermediates and private media
+/work/
+/outputs/
+/generated_images/
+*.wav
+*.m4a
